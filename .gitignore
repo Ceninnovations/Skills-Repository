@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+
+# Env / secrets
+.env
+*.local
+
+# Build output
+dist/
+.nuxt/
+.output/
+.data/
+
+# Logs / scratch
+*.log
+server.log
+dev.log
+build.log
+install*.log
+pnpm.log
+
+# Scraped source of the original marketplace (kept out of the public repo)
+existing-site/
+
+# OS
+.DS_Store
+Thumbs.db

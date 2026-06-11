@@ -1,0 +1,3232 @@
+{
+  "categories": [
+    {
+      "name": "Email Marketing",
+      "slug": "email-marketing",
+      "icon": "megaphone",
+      "color": "#EC4899",
+      "description": "Email Marketing skills.",
+      "sortOrder": 1
+    },
+    {
+      "name": "Database & Backend",
+      "slug": "database-backend",
+      "icon": "code",
+      "color": "#8B5CF6",
+      "description": "Database & Backend skills.",
+      "sortOrder": 2
+    },
+    {
+      "name": "Automation",
+      "slug": "automation",
+      "icon": "bolt",
+      "color": "#F59E0B",
+      "description": "Automation skills.",
+      "sortOrder": 3
+    },
+    {
+      "name": "Productivity",
+      "slug": "productivity",
+      "icon": "check",
+      "color": "#A855F7",
+      "description": "Productivity skills.",
+      "sortOrder": 4
+    },
+    {
+      "name": "CRM & Sales",
+      "slug": "crm-sales",
+      "icon": "users",
+      "color": "#10B981",
+      "description": "CRM & Sales skills.",
+      "sortOrder": 5
+    },
+    {
+      "name": "Cloud & Deploy",
+      "slug": "cloud-deploy",
+      "icon": "cloud",
+      "color": "#0EA5E9",
+      "description": "Cloud & Deploy skills.",
+      "sortOrder": 6
+    },
+    {
+      "name": "Links",
+      "slug": "links",
+      "icon": "puzzle",
+      "color": "#14B8A6",
+      "description": "Links skills.",
+      "sortOrder": 7
+    },
+    {
+      "name": "Scheduling",
+      "slug": "scheduling",
+      "icon": "check",
+      "color": "#3B82F6",
+      "description": "Scheduling skills.",
+      "sortOrder": 8
+    },
+    {
+      "name": "AI & Content",
+      "slug": "ai-content",
+      "icon": "sparkles",
+      "color": "#6366F1",
+      "description": "AI & Content skills.",
+      "sortOrder": 9
+    },
+    {
+      "name": "Support",
+      "slug": "support",
+      "icon": "chat",
+      "color": "#06B6D4",
+      "description": "Support skills.",
+      "sortOrder": 10
+    },
+    {
+      "name": "Storage",
+      "slug": "storage",
+      "icon": "cloud",
+      "color": "#0EA5E9",
+      "description": "Storage skills.",
+      "sortOrder": 11
+    },
+    {
+      "name": "Design & Media",
+      "slug": "design-media",
+      "icon": "palette",
+      "color": "#F43F5E",
+      "description": "Design & Media skills.",
+      "sortOrder": 12
+    },
+    {
+      "name": "Forms & Surveys",
+      "slug": "forms-surveys",
+      "icon": "check",
+      "color": "#3B82F6",
+      "description": "Forms & Surveys skills.",
+      "sortOrder": 13
+    },
+    {
+      "name": "Payments & Finance",
+      "slug": "payments-finance",
+      "icon": "dollar",
+      "color": "#22C55E",
+      "description": "Payments & Finance skills.",
+      "sortOrder": 14
+    },
+    {
+      "name": "E-commerce",
+      "slug": "e-commerce",
+      "icon": "dollar",
+      "color": "#22C55E",
+      "description": "E-commerce skills.",
+      "sortOrder": 15
+    },
+    {
+      "name": "Communication",
+      "slug": "communication",
+      "icon": "chat",
+      "color": "#06B6D4",
+      "description": "Communication skills.",
+      "sortOrder": 16
+    },
+    {
+      "name": "Social Media",
+      "slug": "social-media",
+      "icon": "megaphone",
+      "color": "#EC4899",
+      "description": "Social Media skills.",
+      "sortOrder": 17
+    },
+    {
+      "name": "Video",
+      "slug": "video",
+      "icon": "chart",
+      "color": "#EF4444",
+      "description": "Video skills.",
+      "sortOrder": 18
+    },
+    {
+      "name": "Meetings",
+      "slug": "meetings",
+      "icon": "chat",
+      "color": "#06B6D4",
+      "description": "Meetings skills.",
+      "sortOrder": 19
+    },
+    {
+      "name": "Chad's Skills",
+      "slug": "chad-s-skills",
+      "icon": "star",
+      "color": "#F59E0B",
+      "description": "Chad's Skills skills.",
+      "sortOrder": 20
+    },
+    {
+      "name": "Business Builder",
+      "slug": "business-builder",
+      "icon": "diamond",
+      "color": "#8B5CF6",
+      "description": "Business Builder skills.",
+      "sortOrder": 21
+    },
+    {
+      "name": "Control Board",
+      "slug": "control-board",
+      "icon": "grid",
+      "color": "#64748B",
+      "description": "Control Board skills.",
+      "sortOrder": 22
+    },
+    {
+      "name": "Grand Daddy Skills",
+      "slug": "grand-daddy-skills",
+      "icon": "diamond",
+      "color": "#EAB308",
+      "description": "Grand Daddy Skills skills.",
+      "sortOrder": 23
+    }
+  ],
+  "skills": [
+    {
+      "name": "Activecampaign Email",
+      "slug": "activecampaign-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive access to the ActiveCampaign API for managing contacts, email campaigns, marketing automations, and sales CRM. Use this skill",
+      "longDescription": "Provides comprehensive access to the ActiveCampaign API for managing contacts, email campaigns, marketing automations, and sales CRM. Use this skill",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "⚡",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/activecampaign-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 1
+    },
+    {
+      "name": "Airtable Db",
+      "slug": "airtable-db",
+      "categorySlug": "database-backend",
+      "shortDescription": "Seamlessly manage and automate your Airtable databases. This skill empowers you to perform comprehensive CRUD operations on records, manage base sche",
+      "longDescription": "Seamlessly manage and automate your Airtable databases. This skill empowers you to perform comprehensive CRUD operations on records, manage base sche",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📊",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/airtable-db.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 2
+    },
+    {
+      "name": "Anthropic Assistant",
+      "slug": "anthropic-assistant",
+      "categorySlug": "automation",
+      "shortDescription": "Activates the Anthropic Claude 3 model via the Messages API to perform advanced reasoning, text and vision analysis, and complex instruction-followin",
+      "longDescription": "Activates the Anthropic Claude 3 model via the Messages API to perform advanced reasoning, text and vision analysis, and complex instruction-followin",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🧠",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/anthropic-assistant.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 3
+    },
+    {
+      "name": "Asana Productivity",
+      "slug": "asana-productivity",
+      "categorySlug": "productivity",
+      "shortDescription": "Supercharge your productivity by managing Asana tasks, projects, and workflows directly from your command line. Use this skill to create, search, and",
+      "longDescription": "Supercharge your productivity by managing Asana tasks, projects, and workflows directly from your command line. Use this skill to create, search, and",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📋",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/asana-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 4
+    },
+    {
+      "name": "Asana Tasks",
+      "slug": "asana-tasks",
+      "categorySlug": "productivity",
+      "shortDescription": "Seamlessly manage your Asana workflows by creating, updating, and searching for tasks, projects, and subtasks. Use this skill to assign work, set dea",
+      "longDescription": "Seamlessly manage your Asana workflows by creating, updating, and searching for tasks, projects, and subtasks. Use this skill to assign work, set dea",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "✅",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/asana-tasks.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 5
+    },
+    {
+      "name": "Attio Crm",
+      "slug": "attio-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Supercharge your customer relationship management by seamlessly integrating with Attio. This skill empowers you to create, retrieve, update, and delet",
+      "longDescription": "Supercharge your customer relationship management by seamlessly integrating with Attio. This skill empowers you to create, retrieve, update, and delet",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟣",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/attio-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 6
+    },
+    {
+      "name": "Aws Manager",
+      "slug": "aws-manager",
+      "categorySlug": "cloud-deploy",
+      "shortDescription": "Provides comprehensive management of Amazon Web Services (AWS) resources. Use this skill for provisioning, monitoring, and administering core AWS ser",
+      "longDescription": "Provides comprehensive management of Amazon Web Services (AWS) resources. Use this skill for provisioning, monitoring, and administering core AWS ser",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "☁️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/aws-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 7
+    },
+    {
+      "name": "Azure Manager",
+      "slug": "azure-manager",
+      "categorySlug": "cloud-deploy",
+      "shortDescription": "Manages Microsoft Azure resources, including VMs, storage, and resource groups. Use this skill to automate Azure infrastructure provisioning, managem",
+      "longDescription": "Manages Microsoft Azure resources, including VMs, storage, and resource groups. Use this skill to automate Azure infrastructure provisioning, managem",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔷",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/azure-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 8
+    },
+    {
+      "name": "Beehiiv Newsletter",
+      "slug": "beehiiv-newsletter",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive management of Beehiiv newsletters, including publications, posts, subscribers, and segments. Activate this skill for tasks inv",
+      "longDescription": "Provides comprehensive management of Beehiiv newsletters, including publications, posts, subscribers, and segments. Activate this skill for tasks inv",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🐝",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/beehiiv-newsletter.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 9
+    },
+    {
+      "name": "Bigcommerce Store",
+      "slug": "bigcommerce-store",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage your BigCommerce store with comprehensive API-driven control. This skill empowers you to automate product catalog management, strea",
+      "longDescription": "Seamlessly manage your BigCommerce store with comprehensive API-driven control. This skill empowers you to automate product catalog management, strea",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🏪",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/bigcommerce-store.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 10
+    },
+    {
+      "name": "Bitly Links",
+      "slug": "bitly-links",
+      "categorySlug": "links",
+      "shortDescription": "Supercharge your link management with the Bitly API. This skill allows you to shorten URLs, create branded links, track detailed click analytics, and",
+      "longDescription": "Supercharge your link management with the Bitly API. This skill allows you to shorten URLs, create branded links, track detailed click analytics, and",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔗",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/bitly-links.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 11
+    },
+    {
+      "name": "Brevo Email",
+      "slug": "brevo-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Powerfully manage your entire Brevo email marketing and transactional messaging workflow. This skill enables creating and sending dynamic email campa",
+      "longDescription": "Powerfully manage your entire Brevo email marketing and transactional messaging workflow. This skill enables creating and sending dynamic email campa",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📧",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/brevo-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 12
+    },
+    {
+      "name": "Calcom Scheduler",
+      "slug": "calcom-scheduler",
+      "categorySlug": "scheduling",
+      "shortDescription": "Seamlessly manage your entire scheduling workflow on Cal.com. This skill empowers you to create and manage event types, control availability, handle",
+      "longDescription": "Seamlessly manage your entire scheduling workflow on Cal.com. This skill empowers you to create and manage event types, control availability, handle",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🗓️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/calcom-scheduler.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 13
+    },
+    {
+      "name": "Chargebee Billing",
+      "slug": "chargebee-billing",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive, automated control over the Chargebee billing and subscription management platform. Use this skill for end-to-end revenue oper",
+      "longDescription": "Provides comprehensive, automated control over the Chargebee billing and subscription management platform. Use this skill for end-to-end revenue oper",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔄",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/chargebee-billing.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 14
+    },
+    {
+      "name": "Claude Assistant",
+      "slug": "claude-assistant",
+      "categorySlug": "ai-content",
+      "shortDescription": "Unlock advanced reasoning and analysis by integrating Anthropic's Claude 3.5 Sonnet. This skill enables sophisticated text generation, in-depth image",
+      "longDescription": "Unlock advanced reasoning and analysis by integrating Anthropic's Claude 3.5 Sonnet. This skill enables sophisticated text generation, in-depth image",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🧠",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/claude-assistant.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 15
+    },
+    {
+      "name": "Clickup Manager",
+      "slug": "clickup-manager",
+      "categorySlug": "automation",
+      "shortDescription": "Supercharge your productivity by managing ClickUp workspaces, projects, and tasks directly through chat. This skill enables you to create, assign, and",
+      "longDescription": "Supercharge your productivity by managing ClickUp workspaces, projects, and tasks directly through chat. This skill enables you to create, assign, and",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🚀",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/clickup-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 16
+    },
+    {
+      "name": "Clickup Productivity",
+      "slug": "clickup-productivity",
+      "categorySlug": "automation",
+      "shortDescription": "Automate your entire ClickUp workflow. This skill enables you to create, retrieve, update, and delete tasks, manage project structures like spaces, f",
+      "longDescription": "Automate your entire ClickUp workflow. This skill enables you to create, retrieve, update, and delete tasks, manage project structures like spaces, f",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🖱️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/clickup-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 17
+    },
+    {
+      "name": "Close Crm",
+      "slug": "close-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Full Close CRM management — leads, contacts, opportunities, activities, email sequences, call logging, smart views, and pipeline analytics via the Clo",
+      "longDescription": "Full Close CRM management — leads, contacts, opportunities, activities, email sequences, call logging, smart views, and pipeline analytics via the Clo",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟢",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/close-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 18
+    },
+    {
+      "name": "Cloudinary Media",
+      "slug": "cloudinary-media",
+      "categorySlug": "cloud-deploy",
+      "shortDescription": "Seamlessly manage your entire media lifecycle on Cloudinary. This skill enables you to upload, transform, optimize, and deliver images and videos, as",
+      "longDescription": "Seamlessly manage your entire media lifecycle on Cloudinary. This skill enables you to upload, transform, optimize, and deliver images and videos, as",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "☁️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/cloudinary-media.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 19
+    },
+    {
+      "name": "Cold Outreach Sequencer",
+      "slug": "cold-outreach-sequencer",
+      "categorySlug": "automation",
+      "shortDescription": "Drives scalable B2B sales development by automating hyper-personalized cold email campaigns. It researches prospects, crafts unique AI-generated mess",
+      "longDescription": "Drives scalable B2B sales development by automating hyper-personalized cold email campaigns. It researches prospects, crafts unique AI-generated mess",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎯",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/cold-outreach-sequencer.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 20
+    },
+    {
+      "name": "Competitor Intelligence Monitor",
+      "slug": "competitor-intelligence-monitor",
+      "categorySlug": "automation",
+      "shortDescription": "A comprehensive intelligence agent that automates competitor monitoring across websites, pricing, product launches, customer reviews, and social media",
+      "longDescription": "A comprehensive intelligence agent that automates competitor monitoring across websites, pricing, product launches, customer reviews, and social media",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔍",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/competitor-intelligence-monitor.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 21
+    },
+    {
+      "name": "Contentful Cms",
+      "slug": "contentful-cms",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage your entire Contentful stack. This skill empowers you to create, edit, publish, and archive content, manage assets, and even automa",
+      "longDescription": "Seamlessly manage your entire Contentful stack. This skill empowers you to create, edit, publish, and archive content, manage assets, and even automa",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📦",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/contentful-cms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 22
+    },
+    {
+      "name": "Convertkit Email",
+      "slug": "convertkit-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive management of ConvertKit email marketing campaigns. Use this skill to handle subscribers, automate email sequences, manage tag",
+      "longDescription": "Provides comprehensive management of ConvertKit email marketing campaigns. Use this skill to handle subscribers, automate email sequences, manage tag",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "✉️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/convertkit-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 23
+    },
+    {
+      "name": "Copper Crm",
+      "slug": "copper-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Seamlessly manage your entire Copper CRM workflow. This skill empowers you to create, retrieve, update, and delete leads, people, companies, opportun",
+      "longDescription": "Seamlessly manage your entire Copper CRM workflow. This skill empowers you to create, retrieve, update, and delete leads, people, companies, opportun",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟤",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/copper-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 24
+    },
+    {
+      "name": "Crisp Support",
+      "slug": "crisp-support",
+      "categorySlug": "support",
+      "shortDescription": "Manages customer support and engagement using the Crisp API. This skill is ideal for handling conversations, managing contacts and companies, and acc",
+      "longDescription": "Manages customer support and engagement using the Crisp API. This skill is ideal for handling conversations, managing contacts and companies, and acc",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "💬",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/crisp-support.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 25
+    },
+    {
+      "name": "Discord Manager",
+      "slug": "discord-manager",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive management of Discord servers, enabling automated moderation, user engagement, and content delivery. Use this skill to send ta",
+      "longDescription": "Provides comprehensive management of Discord servers, enabling automated moderation, user engagement, and content delivery. Use this skill to send ta",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎮",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/discord-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 26
+    },
+    {
+      "name": "Dropbox Storage",
+      "slug": "dropbox-storage",
+      "categorySlug": "storage",
+      "shortDescription": "Seamlessly manage and synchronize files, folders, and shared links with the Dropbox API. Use this skill to build robust workflows for cloud storage,",
+      "longDescription": "Seamlessly manage and synchronize files, folders, and shared links with the Dropbox API. Use this skill to build robust workflows for cloud storage,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "💧",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/dropbox-storage.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 27
+    },
+    {
+      "name": "Dub Links",
+      "slug": "dub-links",
+      "categorySlug": "links",
+      "shortDescription": "Supercharge your link management with the Dub.co API. Create, track, and manage branded short links, analyze click-through rates, and organize your m",
+      "longDescription": "Supercharge your link management with the Dub.co API. Create, track, and manage branded short links, analyze click-through rates, and organize your m",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔗",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/dub-links.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 28
+    },
+    {
+      "name": "Ecwid Store",
+      "slug": "ecwid-store",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage your Ecwid e-commerce store with comprehensive support for products, orders, customers, and more. Use this skill for all administra",
+      "longDescription": "Seamlessly manage your Ecwid e-commerce store with comprehensive support for products, orders, customers, and more. Use this skill for all administra",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🛍️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/ecwid-store.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 29
+    },
+    {
+      "name": "Elevenlabs Voice",
+      "slug": "elevenlabs-voice",
+      "categorySlug": "automation",
+      "shortDescription": "Unlock hyper-realistic text-to-speech (TTS) and voice cloning with the ElevenLabs API. Use this skill to generate high-quality audio for videos, podc",
+      "longDescription": "Unlock hyper-realistic text-to-speech (TTS) and voice cloning with the ElevenLabs API. Use this skill to generate high-quality audio for videos, podc",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎙️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/elevenlabs-voice.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 30
+    },
+    {
+      "name": "Figma Design",
+      "slug": "figma-design",
+      "categorySlug": "design-media",
+      "shortDescription": "Seamlessly integrate with Figma to manage design files, components, and prototypes. Use this skill to automate design handoffs, export assets, and str",
+      "longDescription": "Seamlessly integrate with Figma to manage design files, components, and prototypes. Use this skill to automate design handoffs, export assets, and str",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎨",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/figma-design.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 31
+    },
+    {
+      "name": "Firebase Backend",
+      "slug": "firebase-backend",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive management of Firebase services via REST API, enabling interaction with Firestore, Realtime Database, Authentication, Cloud St",
+      "longDescription": "Provides comprehensive management of Firebase services via REST API, enabling interaction with Firestore, Realtime Database, Authentication, Cloud St",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔥",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/firebase-backend.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 32
+    },
+    {
+      "name": "Freshsales Crm",
+      "slug": "freshsales-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Supercharge your sales pipeline by managing contacts, accounts, deals, and tasks in Freshsales CRM. Use this skill for full lifecycle sales management",
+      "longDescription": "Supercharge your sales pipeline by managing contacts, accounts, deals, and tasks in Freshsales CRM. Use this skill for full lifecycle sales management",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟢",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/freshsales-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 33
+    },
+    {
+      "name": "Gcloud Manager",
+      "slug": "gcloud-manager",
+      "categorySlug": "cloud-deploy",
+      "shortDescription": "'Seamlessly manage your entire Google Cloud Platform infrastructure. This skill empowers you to control Compute Engine, Cloud Storage, BigQuery, GKE,",
+      "longDescription": "'Seamlessly manage your entire Google Cloud Platform infrastructure. This skill empowers you to control Compute Engine, Cloud Storage, BigQuery, GKE,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "☁️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/gcloud-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 34
+    },
+    {
+      "name": "Gemini Assistant",
+      "slug": "gemini-assistant",
+      "categorySlug": "automation",
+      "shortDescription": "A comprehensive skill for leveraging Google's Gemini 2.0 family of models (Flash and Pro) for advanced multimodal content generation, analysis, and in",
+      "longDescription": "A comprehensive skill for leveraging Google's Gemini 2.0 family of models (Flash and Pro) for advanced multimodal content generation, analysis, and in",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "✨",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/gemini-assistant.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 35
+    },
+    {
+      "name": "Github Repos",
+      "slug": "github-repos",
+      "categorySlug": "automation",
+      "shortDescription": "Comprehensive GitHub repository management via the REST API. This skill enables end-to-end workflows including repository creation, issue tracking, p",
+      "longDescription": "Comprehensive GitHub repository management via the REST API. This skill enables end-to-end workflows including repository creation, issue tracking, p",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🐙",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/github-repos.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 36
+    },
+    {
+      "name": "Gitlab Repos",
+      "slug": "gitlab-repos",
+      "categorySlug": "automation",
+      "shortDescription": "Comprehensive GitLab project and repository management. Use this skill to create, list, and manage projects, repositories, merge requests, issues, pi",
+      "longDescription": "Comprehensive GitLab project and repository management. Use this skill to create, list, and manage projects, repositories, merge requests, issues, pi",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🦊",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/gitlab-repos.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 37
+    },
+    {
+      "name": "Gmail Inbox",
+      "slug": "gmail-inbox",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive, secure, and efficient management of Gmail inboxes. Use this skill to send, read, search, and organize emails, manage labels a",
+      "longDescription": "Provides comprehensive, secure, and efficient management of Gmail inboxes. Use this skill to send, read, search, and organize emails, manage labels a",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📧",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/gmail-inbox.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 38
+    },
+    {
+      "name": "Google Calendar",
+      "slug": "google-calendar",
+      "categorySlug": "scheduling",
+      "shortDescription": "Seamlessly manage Google Calendar to orchestrate events, schedules, and team availability. Use this skill for creating, searching, and updating calen",
+      "longDescription": "Seamlessly manage Google Calendar to orchestrate events, schedules, and team availability. Use this skill for creating, searching, and updating calen",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📆",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/google-calendar.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 39
+    },
+    {
+      "name": "Google Drive",
+      "slug": "google-drive",
+      "categorySlug": "storage",
+      "shortDescription": "Automate file management in Google Drive. This skill enables creating, searching, sharing, and organizing documents, spreadsheets, and folders to str",
+      "longDescription": "Automate file management in Google Drive. This skill enables creating, searching, sharing, and organizing documents, spreadsheets, and folders to str",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📁",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/google-drive.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 40
+    },
+    {
+      "name": "Google Forms",
+      "slug": "google-forms",
+      "categorySlug": "forms-surveys",
+      "shortDescription": "Seamlessly create, manage, and analyze Google Forms and responses. Use this skill to build surveys, collect feedback, automate data entry from forms,",
+      "longDescription": "Seamlessly create, manage, and analyze Google Forms and responses. Use this skill to build surveys, collect feedback, automate data entry from forms,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📝",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/google-forms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 41
+    },
+    {
+      "name": "Gumroad Sales",
+      "slug": "gumroad-sales",
+      "categorySlug": "automation",
+      "shortDescription": "Automate Gumroad sales, subscriber, and product management. Use this skill to get sales reports, manage digital products, track subscriber activity, g",
+      "longDescription": "Automate Gumroad sales, subscriber, and product management. Use this skill to get sales reports, manage digital products, track subscriber activity, g",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎀",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/gumroad-sales.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 42
+    },
+    {
+      "name": "Hubspot Crm",
+      "slug": "hubspot-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Unlock comprehensive HubSpot CRM management. This skill enables creating, reading, updating, and deleting contacts, companies, and deals. It also sup",
+      "longDescription": "Unlock comprehensive HubSpot CRM management. This skill enables creating, reading, updating, and deleting contacts, companies, and deals. It also sup",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟠",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/hubspot-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 43
+    },
+    {
+      "name": "Imagekit Media",
+      "slug": "imagekit-media",
+      "categorySlug": "automation",
+      "shortDescription": "Unlock powerful, on-the-fly image and video transformations, optimization, and delivery with the ImageKit API. Use this skill to manage your entire m",
+      "longDescription": "Unlock powerful, on-the-fly image and video transformations, optimization, and delivery with the ImageKit API. Use this skill to manage your entire m",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🖼️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/imagekit-media.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 44
+    },
+    {
+      "name": "Intercom Support",
+      "slug": "intercom-support",
+      "categorySlug": "support",
+      "shortDescription": "Manages customer support and engagement using the Intercom API. Use this skill to handle conversations, manage contacts and companies, search and cre",
+      "longDescription": "Manages customer support and engagement using the Intercom API. Use this skill to handle conversations, manage contacts and companies, search and cre",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "💬",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/intercom-support.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 45
+    },
+    {
+      "name": "Jira Issues",
+      "slug": "jira-issues",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage Jira Cloud projects and issues via the REST API. This skill empowers you to create, update, and search for issues using JQL, transi",
+      "longDescription": "Seamlessly manage Jira Cloud projects and issues via the REST API. This skill empowers you to create, update, and search for issues using JQL, transi",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎫",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/jira-issues.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 46
+    },
+    {
+      "name": "Jotform Forms",
+      "slug": "jotform-forms",
+      "categorySlug": "forms-surveys",
+      "shortDescription": "Automate form creation, submission management, and data analysis in Jotform. Use this skill to build dynamic data collection workflows, integrate for",
+      "longDescription": "Automate form creation, submission management, and data analysis in Jotform. Use this skill to build dynamic data collection workflows, integrate for",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📄",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/jotform-forms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 47
+    },
+    {
+      "name": "Klaviyo Email",
+      "slug": "klaviyo-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Unlock comprehensive Klaviyo email marketing automation. This skill enables end-to-end management of your email marketing operations, from granular p",
+      "longDescription": "Unlock comprehensive Klaviyo email marketing automation. This skill enables end-to-end management of your email marketing operations, from granular p",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📧",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/klaviyo-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 48
+    },
+    {
+      "name": "Linear Tracker",
+      "slug": "linear-tracker",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage your software development lifecycle with the Linear Tracker skill. Create, update, and search for issues, manage projects and cycle",
+      "longDescription": "Seamlessly manage your software development lifecycle with the Linear Tracker skill. Create, update, and search for issues, manage projects and cycle",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔷",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/linear-tracker.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 49
+    },
+    {
+      "name": "Magento Store",
+      "slug": "magento-store",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage your Adobe Commerce (Magento) store with comprehensive control over products, customers, and orders. Use this skill for real-time i",
+      "longDescription": "Seamlessly manage your Adobe Commerce (Magento) store with comprehensive control over products, customers, and orders. Use this skill for real-time i",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🏛️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/magento-store.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 50
+    },
+    {
+      "name": "Mailchimp Email",
+      "slug": "mailchimp-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive management of Mailchimp email marketing operations. It allows for seamless handling of audiences (lists), subscriber managemen",
+      "longDescription": "Provides comprehensive management of Mailchimp email marketing operations. It allows for seamless handling of audiences (lists), subscriber managemen",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🐵",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/mailchimp-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 51
+    },
+    {
+      "name": "Mailgun Email",
+      "slug": "mailgun-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive control over the Mailgun email service. It enables sending transactional and bulk emails, managing domain configurations, hand",
+      "longDescription": "Provides comprehensive control over the Mailgun email service. It enables sending transactional and bulk emails, managing domain configurations, hand",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📬",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/mailgun-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 52
+    },
+    {
+      "name": "Make Automation",
+      "slug": "make-automation",
+      "categorySlug": "automation",
+      "shortDescription": "Empower your agent to seamlessly manage and orchestrate Make.com (formerly Integromat) workflows. This skill provides robust capabilities for creatin",
+      "longDescription": "Empower your agent to seamlessly manage and orchestrate Make.com (formerly Integromat) workflows. This skill provides robust capabilities for creatin",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🧩",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/make-automation.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 53
+    },
+    {
+      "name": "Miro Boards",
+      "slug": "miro-boards",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage and enrich Miro boards to supercharge team collaboration. This skill allows you to create, populate, and organize Miro boards with",
+      "longDescription": "Seamlessly manage and enrich Miro boards to supercharge team collaboration. This skill allows you to create, populate, and organize Miro boards with",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎨",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/miro-boards.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 54
+    },
+    {
+      "name": "Monday Productivity",
+      "slug": "monday-productivity",
+      "categorySlug": "automation",
+      "shortDescription": "Supercharge your Monday.com workflows by managing boards, items, updates, and users via the GraphQL API. Use this skill for automating project managem",
+      "longDescription": "Supercharge your Monday.com workflows by managing boards, items, updates, and users via the GraphQL API. Use this skill for automating project managem",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📅",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/monday-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 55
+    },
+    {
+      "name": "Monday Workspace",
+      "slug": "monday-workspace",
+      "categorySlug": "automation",
+      "shortDescription": "Automate your entire Monday.com workflow. This skill provides comprehensive control over your workspace, enabling you to create, retrieve, update, an",
+      "longDescription": "Automate your entire Monday.com workflow. This skill provides comprehensive control over your workspace, enabling you to create, retrieve, update, an",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📊",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/monday-workspace.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 56
+    },
+    {
+      "name": "Netlify Deploy",
+      "slug": "netlify-deploy",
+      "categorySlug": "automation",
+      "shortDescription": "Automate end-to-end website deployment and management on Netlify. Use this skill to deploy sites from a Git repository or local directory, manage DNS",
+      "longDescription": "Automate end-to-end website deployment and management on Netlify. Use this skill to deploy sites from a Git repository or local directory, manage DNS",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🚀",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/netlify-deploy.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 57
+    },
+    {
+      "name": "Notion Ai Writer",
+      "slug": "notion-ai-writer",
+      "categorySlug": "productivity",
+      "shortDescription": "Supercharge your Notion workspace with AI. This skill seamlessly integrates OpenAI's powerful generative capabilities to create, summarize, translate,",
+      "longDescription": "Supercharge your Notion workspace with AI. This skill seamlessly integrates OpenAI's powerful generative capabilities to create, summarize, translate,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🤖",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/notion-ai-writer.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 58
+    },
+    {
+      "name": "Notion Productivity",
+      "slug": "notion-productivity",
+      "categorySlug": "productivity",
+      "shortDescription": "Automate your Notion workflows by creating, searching, and managing pages, databases, and content blocks. Use this skill to integrate Notion with othe",
+      "longDescription": "Automate your Notion workflows by creating, searching, and managing pages, databases, and content blocks. Use this skill to integrate Notion with othe",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📓",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/notion-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 59
+    },
+    {
+      "name": "Notion Workspace",
+      "slug": "notion-workspace",
+      "categorySlug": "productivity",
+      "shortDescription": "Seamlessly manage your Notion workspace with powerful automations. This skill enables creating, updating, and querying pages and databases, appending",
+      "longDescription": "Seamlessly manage your Notion workspace with powerful automations. This skill enables creating, updating, and querying pages and databases, appending",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📝",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/notion-workspace.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 60
+    },
+    {
+      "name": "Openai Assistant",
+      "slug": "openai-assistant",
+      "categorySlug": "ai-content",
+      "shortDescription": "Empowers agents to leverage OpenAI's state-of-the-art models for advanced AI tasks, including sophisticated chat interactions (GPT-4), stunning image",
+      "longDescription": "Empowers agents to leverage OpenAI's state-of-the-art models for advanced AI tasks, including sophisticated chat interactions (GPT-4), stunning image",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🤖",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/openai-assistant.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 61
+    },
+    {
+      "name": "Outlook Calendar",
+      "slug": "outlook-calendar",
+      "categorySlug": "scheduling",
+      "shortDescription": "Seamlessly manage your Microsoft Outlook Calendar. This skill empowers you to create, view, and modify calendar events, schedule and manage meetings,",
+      "longDescription": "Seamlessly manage your Microsoft Outlook Calendar. This skill empowers you to create, view, and modify calendar events, schedule and manage meetings,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🗓️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/outlook-calendar.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 62
+    },
+    {
+      "name": "Outlook Inbox",
+      "slug": "outlook-inbox",
+      "categorySlug": "automation",
+      "shortDescription": "Empowers agents to manage Outlook/Microsoft 365 inboxes by sending, reading, and searching emails, managing folders and rules, and integrating with c",
+      "longDescription": "Empowers agents to manage Outlook/Microsoft 365 inboxes by sending, reading, and searching emails, managing folders and rules, and integrating with c",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📬",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/outlook-inbox.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 63
+    },
+    {
+      "name": "Paypal Payments",
+      "slug": "paypal-payments",
+      "categorySlug": "payments-finance",
+      "shortDescription": "Seamlessly integrate PayPal for secure payment processing, order management, and subscription handling. Use this skill to create and manage orders, c",
+      "longDescription": "Seamlessly integrate PayPal for secure payment processing, order management, and subscription handling. Use this skill to create and manage orders, c",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🅿️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/paypal-payments.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 64
+    },
+    {
+      "name": "Pexels Media",
+      "slug": "pexels-media",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly search and integrate millions of high-quality, royalty-free stock photos and videos from the Pexels library directly into your workflows. U",
+      "longDescription": "Seamlessly search and integrate millions of high-quality, royalty-free stock photos and videos from the Pexels library directly into your workflows. U",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📸",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/pexels-media.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 65
+    },
+    {
+      "name": "Pipedrive Crm",
+      "slug": "pipedrive-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Seamlessly manage your entire sales pipeline and customer relationships in Pipedrive. This skill enables comprehensive control over deals, contacts,",
+      "longDescription": "Seamlessly manage your entire sales pipeline and customer relationships in Pipedrive. This skill enables comprehensive control over deals, contacts,",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔵",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/pipedrive-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 66
+    },
+    {
+      "name": "Plaid Finance",
+      "slug": "plaid-finance",
+      "categorySlug": "ai-content",
+      "shortDescription": "Unlock comprehensive financial data aggregation and account management with the Plaid API. This skill enables seamless bank account linking, real-tim",
+      "longDescription": "Unlock comprehensive financial data aggregation and account management with the Plaid API. This skill enables seamless bank account linking, real-tim",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🏦",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/plaid-finance.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 67
+    },
+    {
+      "name": "Postmark Email",
+      "slug": "postmark-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Powerfully manage all aspects of your application's transactional email. This skill enables you to send individual and batch emails, manage dynamic t",
+      "longDescription": "Powerfully manage all aspects of your application's transactional email. This skill enables you to send individual and batch emails, manage dynamic t",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📮",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/postmark-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 68
+    },
+    {
+      "name": "Razorpay Payments",
+      "slug": "razorpay-payments",
+      "categorySlug": "payments-finance",
+      "shortDescription": "Seamlessly integrate Razorpay to manage the entire payment lifecycle. This skill empowers you to create and manage orders, process domestic and inter",
+      "longDescription": "Seamlessly integrate Razorpay to manage the entire payment lifecycle. This skill empowers you to create and manage orders, process domestic and inter",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🇮🇳",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/razorpay-payments.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 69
+    },
+    {
+      "name": "Recurly Billing",
+      "slug": "recurly-billing",
+      "categorySlug": "automation",
+      "shortDescription": "Manages the entire subscription lifecycle, from customer account creation to invoicing and revenue management, using the Recurly REST API. Activate t",
+      "longDescription": "Manages the entire subscription lifecycle, from customer account creation to invoicing and revenue management, using the Recurly REST API. Activate t",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🔁",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/recurly-billing.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 70
+    },
+    {
+      "name": "Salesforce Crm",
+      "slug": "salesforce-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Supercharge your sales workflow by seamlessly managing Salesforce CRM data. This skill empowers you to create, retrieve, update, and delete records fo",
+      "longDescription": "Supercharge your sales workflow by seamlessly managing Salesforce CRM data. This skill empowers you to create, retrieve, update, and delete records fo",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "☁️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/salesforce-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 71
+    },
+    {
+      "name": "Sanity Cms",
+      "slug": "sanity-cms",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive, high-speed management of the Sanity.io headless CMS. Use this skill for advanced programmatic content operations, including G",
+      "longDescription": "Provides comprehensive, high-speed management of the Sanity.io headless CMS. Use this skill for advanced programmatic content operations, including G",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎨",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/sanity-cms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 72
+    },
+    {
+      "name": "Sendgrid Email",
+      "slug": "sendgrid-email",
+      "categorySlug": "email-marketing",
+      "shortDescription": "Provides comprehensive SendGrid email functionality, enabling the sending of transactional and marketing emails, dynamic template and contact list ma",
+      "longDescription": "Provides comprehensive SendGrid email functionality, enabling the sending of transactional and marketing emails, dynamic template and contact list ma",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📨",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/sendgrid-email.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 73
+    },
+    {
+      "name": "Shopify Store",
+      "slug": "shopify-store",
+      "categorySlug": "e-commerce",
+      "shortDescription": "Seamlessly manage your Shopify store with comprehensive support for products, orders, customers, and inventory. This skill enables automation of dail",
+      "longDescription": "Seamlessly manage your Shopify store with comprehensive support for products, orders, customers, and inventory. This skill enables automation of dail",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🛍️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/shopify-store.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 74
+    },
+    {
+      "name": "Slack Manager",
+      "slug": "slack-manager",
+      "categorySlug": "communication",
+      "shortDescription": "Seamlessly manage your Slack workspace with advanced controls. This skill empowers you to automate messaging, manage channels and users, handle files",
+      "longDescription": "Seamlessly manage your Slack workspace with advanced controls. This skill empowers you to automate messaging, manage channels and users, handle files",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "💬",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/slack-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 75
+    },
+    {
+      "name": "Square Payments",
+      "slug": "square-payments",
+      "categorySlug": "payments-finance",
+      "shortDescription": "Empowers agents to manage the entire customer lifecycle with Square, from processing payments and creating invoices to managing customer data and inv",
+      "longDescription": "Empowers agents to manage the entire customer lifecycle with Square, from processing payments and creating invoices to managing customer data and inv",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟦",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/square-payments.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 76
+    },
+    {
+      "name": "Strapi Cms",
+      "slug": "strapi-cms",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage and automate your Strapi headless CMS. This skill empowers you to perform comprehensive content operations, including advanced filt",
+      "longDescription": "Seamlessly manage and automate your Strapi headless CMS. This skill empowers you to perform comprehensive content operations, including advanced filt",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📝",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/strapi-cms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 77
+    },
+    {
+      "name": "Stripe Payments",
+      "slug": "stripe-payments",
+      "categorySlug": "payments-finance",
+      "shortDescription": "Seamlessly integrate Stripe to manage the entire customer lifecycle, from creating customers and processing one-time charges to handling recurring su",
+      "longDescription": "Seamlessly integrate Stripe to manage the entire customer lifecycle, from creating customers and processing one-time charges to handling recurring su",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "💳",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/stripe-payments.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 78
+    },
+    {
+      "name": "Supabase Db",
+      "slug": "supabase-db",
+      "categorySlug": "database-backend",
+      "shortDescription": "Provides comprehensive, high-level control over Supabase projects. Use it to manage database records, user authentication, file storage, and serverle",
+      "longDescription": "Provides comprehensive, high-level control over Supabase projects. Use it to manage database records, user authentication, file storage, and serverle",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "⚡",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/supabase-db.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 79
+    },
+    {
+      "name": "Surveysparrow Forms",
+      "slug": "surveysparrow-forms",
+      "categorySlug": "forms-surveys",
+      "shortDescription": "Automate survey lifecycle and data collection using the SurveySparrow API. This skill enables creating, managing, and sharing surveys, as well as ret",
+      "longDescription": "Automate survey lifecycle and data collection using the SurveySparrow API. This skill enables creating, managing, and sharing surveys, as well as ret",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🐦",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/surveysparrow-forms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 80
+    },
+    {
+      "name": "Telegram Bot",
+      "slug": "telegram-bot",
+      "categorySlug": "automation",
+      "shortDescription": "Automate Telegram communications with a powerful bot. This skill enables sending targeted messages, managing group dynamics, distributing multimedia",
+      "longDescription": "Automate Telegram communications with a powerful bot. This skill enables sending targeted messages, managing group dynamics, distributing multimedia",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "✈️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/telegram-bot.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 81
+    },
+    {
+      "name": "Todoist Productivity",
+      "slug": "todoist-productivity",
+      "categorySlug": "productivity",
+      "shortDescription": "Supercharge your productivity by managing Todoist tasks, projects, sections, and comments directly through the REST API. Use this skill to create, ret",
+      "longDescription": "Supercharge your productivity by managing Todoist tasks, projects, sections, and comments directly through the REST API. Use this skill to create, ret",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "✅",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/todoist-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 82
+    },
+    {
+      "name": "Todoist Tasks",
+      "slug": "todoist-tasks",
+      "categorySlug": "productivity",
+      "shortDescription": "Supercharge your productivity by managing Todoist tasks and projects via the REST API. Use this skill to create, assign, and track tasks, organize pr",
+      "longDescription": "Supercharge your productivity by managing Todoist tasks and projects via the REST API. Use this skill to create, assign, and track tasks, organize pr",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "☑️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/todoist-tasks.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 83
+    },
+    {
+      "name": "Trello Boards",
+      "slug": "trello-boards",
+      "categorySlug": "productivity",
+      "shortDescription": "Automate Trello workflows with precision. This skill enables creating, managing, and organizing Trello boards, lists, and cards via the REST API. Use",
+      "longDescription": "Automate Trello workflows with precision. This skill enables creating, managing, and organizing Trello boards, lists, and cards via the REST API. Use",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📋",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/trello-boards.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 84
+    },
+    {
+      "name": "Trello Productivity",
+      "slug": "trello-productivity",
+      "categorySlug": "productivity",
+      "shortDescription": "Supercharge your project management with seamless Trello integration. This skill empowers you to create, track, and manage Trello cards, boards, and l",
+      "longDescription": "Supercharge your project management with seamless Trello integration. This skill empowers you to create, track, and manage Trello cards, boards, and l",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📋",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/trello-productivity.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 85
+    },
+    {
+      "name": "Twilio Comms",
+      "slug": "twilio-comms",
+      "categorySlug": "automation",
+      "shortDescription": "Supercharge your applications with robust communication workflows using the Twilio API. This skill enables sending and receiving SMS, MMS, and WhatsA",
+      "longDescription": "Supercharge your applications with robust communication workflows using the Twilio API. This skill enables sending and receiving SMS, MMS, and WhatsA",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📞",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/twilio-comms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 86
+    },
+    {
+      "name": "Twitter Social",
+      "slug": "twitter-social",
+      "categorySlug": "social-media",
+      "shortDescription": "Seamlessly manage Twitter (X) presence by posting tweets, analyzing engagement, and monitoring brand mentions. Use this skill for comprehensive socia",
+      "longDescription": "Seamlessly manage Twitter (X) presence by posting tweets, analyzing engagement, and monitoring brand mentions. Use this skill for comprehensive socia",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🐦",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/twitter-social.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 87
+    },
+    {
+      "name": "Typeform Forms",
+      "slug": "typeform-forms",
+      "categorySlug": "forms-surveys",
+      "shortDescription": "Seamlessly create, manage, and analyze Typeform surveys, forms, and quizzes. Use this skill to automate response collection, build custom onboarding",
+      "longDescription": "Seamlessly create, manage, and analyze Typeform surveys, forms, and quizzes. Use this skill to automate response collection, build custom onboarding",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📋",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/typeform-forms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 88
+    },
+    {
+      "name": "Unsplash Media",
+      "slug": "unsplash-media",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly search, discover, and integrate millions of high-resolution, royalty-free images from Unsplash directly into your projects. Use this skill",
+      "longDescription": "Seamlessly search, discover, and integrate millions of high-resolution, royalty-free images from Unsplash directly into your projects. Use this skill",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🖼️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/unsplash-media.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 89
+    },
+    {
+      "name": "Vercel Deploy",
+      "slug": "vercel-deploy",
+      "categorySlug": "automation",
+      "shortDescription": "Effortlessly deploy and manage your web projects on Vercel. This skill allows you to automate deployments, manage custom domains, configure environme",
+      "longDescription": "Effortlessly deploy and manage your web projects on Vercel. This skill allows you to automate deployments, manage custom domains, configure environme",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "▲",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/vercel-deploy.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 90
+    },
+    {
+      "name": "Whatsapp Business",
+      "slug": "whatsapp-business",
+      "categorySlug": "automation",
+      "shortDescription": "Automate customer communication and manage workflows on the WhatsApp Business Cloud API. Use this skill to send transactional messages, marketing not",
+      "longDescription": "Automate customer communication and manage workflows on the WhatsApp Business Cloud API. Use this skill to send transactional messages, marketing not",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📱",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/whatsapp-business.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 91
+    },
+    {
+      "name": "Wistia Video",
+      "slug": "wistia-video",
+      "categorySlug": "video",
+      "shortDescription": "Seamlessly manage your entire Wistia video lifecycle, from uploading and organizing content in projects to accessing detailed analytics and customizin",
+      "longDescription": "Seamlessly manage your entire Wistia video lifecycle, from uploading and organizing content in projects to accessing detailed analytics and customizin",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎥",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/wistia-video.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 92
+    },
+    {
+      "name": "Woocommerce Store",
+      "slug": "woocommerce-store",
+      "categorySlug": "e-commerce",
+      "shortDescription": "Unlock powerful e-commerce automation. This skill provides comprehensive control over your WooCommerce store via the REST API, enabling you to manage",
+      "longDescription": "Unlock powerful e-commerce automation. This skill provides comprehensive control over your WooCommerce store via the REST API, enabling you to manage",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🛒",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/woocommerce-store.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 93
+    },
+    {
+      "name": "Wordpress Cms",
+      "slug": "wordpress-cms",
+      "categorySlug": "automation",
+      "shortDescription": "Automate your WordPress content lifecycle. This skill empowers you to create, manage, and publish posts, pages, and media, as well as handle users, c",
+      "longDescription": "Automate your WordPress content lifecycle. This skill empowers you to create, manage, and publish posts, pages, and media, as well as handle users, c",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📝",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/wordpress-cms.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 94
+    },
+    {
+      "name": "Xano Backend",
+      "slug": "xano-backend",
+      "categorySlug": "automation",
+      "shortDescription": "Provides comprehensive management of Xano no-code backends. Use this skill for full CRUD operations on database records, user authentication, file ma",
+      "longDescription": "Provides comprehensive management of Xano no-code backends. Use this skill for full CRUD operations on database records, user authentication, file ma",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🛠️",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/xano-backend.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 95
+    },
+    {
+      "name": "Youtube Manager",
+      "slug": "youtube-manager",
+      "categorySlug": "video",
+      "shortDescription": "Provides comprehensive YouTube channel and video management. Use it to search for videos, manage playlists and subscriptions, upload content, and ret",
+      "longDescription": "Provides comprehensive YouTube channel and video management. Use it to search for videos, manage playlists and subscriptions, upload content, and ret",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📺",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/youtube-manager.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 96
+    },
+    {
+      "name": "Youtube Video",
+      "slug": "youtube-video",
+      "categorySlug": "video",
+      "shortDescription": "Seamlessly manage your YouTube presence. This skill empowers you to upload videos, analyze performance with detailed channel and video statistics, ma",
+      "longDescription": "Seamlessly manage your YouTube presence. This skill empowers you to upload videos, analyze performance with detailed channel and video statistics, ma",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎥",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/youtube-video.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 97
+    },
+    {
+      "name": "Zapier Automation",
+      "slug": "zapier-automation",
+      "categorySlug": "automation",
+      "shortDescription": "Seamlessly manage and automate your Zapier workflows. This skill enables you to create, monitor, and manage Zaps, connections, and app triggers via t",
+      "longDescription": "Seamlessly manage and automate your Zapier workflows. This skill enables you to create, monitor, and manage Zaps, connections, and app triggers via t",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "⚡",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/zapier-automation.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 98
+    },
+    {
+      "name": "Zendesk Support",
+      "slug": "zendesk-support",
+      "categorySlug": "support",
+      "shortDescription": "Automates comprehensive customer support operations in Zendesk. Use this skill to create, track, and update support tickets, manage users and organiz",
+      "longDescription": "Automates comprehensive customer support operations in Zendesk. Use this skill to create, track, and update support tickets, manage users and organiz",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🎫",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/zendesk-support.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 99
+    },
+    {
+      "name": "Zoho Crm",
+      "slug": "zoho-crm",
+      "categorySlug": "crm-sales",
+      "shortDescription": "Automate your entire sales and customer relationship lifecycle with the Zoho CRM skill. It provides comprehensive, expert-level control over leads, c",
+      "longDescription": "Automate your entire sales and customer relationship lifecycle with the Zoho CRM skill. It provides comprehensive, expert-level control over leads, c",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "🟡",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/zoho-crm.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 100
+    },
+    {
+      "name": "Zoom Meetings",
+      "slug": "zoom-meetings",
+      "categorySlug": "meetings",
+      "shortDescription": "Automate Zoom meeting and webinar workflows, including scheduling, participant management, and cloud recording administration. Use this skill to crea",
+      "longDescription": "Automate Zoom meeting and webinar workflows, including scheduling, participant management, and cloud recording administration. Use this skill to crea",
+      "tags": [
+        "API Integration",
+        "Automation Support",
+        "Real-time Sync",
+        "Error Handling"
+      ],
+      "icon": "📹",
+      "colorClass": "bg-blue-100",
+      "zipFileUrl": "/uploads/imported/zoom-meetings.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 101
+    },
+    {
+      "name": "Inbox Copywriter",
+      "slug": "inbox-copywriter",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "Write high-converting emails for all occasions: promotions, storytelling, sales, and more. Master the art of email copywriting with proven frameworks and multiple writing styles for maximum engagement.",
+      "longDescription": "Write high-converting emails for all occasions: promotions, storytelling, sales, and more. Master the art of email copywriting with proven frameworks and multiple writing styles for maximum engagement.",
+      "tags": [
+        "Email Copywriting",
+        "Promotional Emails",
+        "Story-Driven Content",
+        "Sales Frameworks",
+        "Conversion Optimization"
+      ],
+      "icon": "📧",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/email-conversion-engine-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 102
+    },
+    {
+      "name": "Sales Page Skill",
+      "slug": "sales-page-skill",
+      "categorySlug": "business-builder",
+      "shortDescription": "Generate high-converting sales pages and deploy them directly to Vercel. Create complete, weaponized sales pages with proven copywriting formulas and instant deployment capabilities.",
+      "longDescription": "Generate high-converting sales pages and deploy them directly to Vercel. Create complete, weaponized sales pages with proven copywriting formulas and instant deployment capabilities.",
+      "tags": [
+        "Sales Page Generation",
+        "Vercel Deployment",
+        "Direct Response Copy",
+        "Conversion Optimization",
+        "Instant Publishing"
+      ],
+      "icon": "📄",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/salespage-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 103
+    },
+    {
+      "name": "Video Sales Letter",
+      "slug": "video-sales-letter",
+      "categorySlug": "business-builder",
+      "shortDescription": "Create professional Video Sales Letters (VSLs) with AI voice cloning. Transform sales pages into compelling video content with your own voice, complete with automated slide generation and video compilation.",
+      "longDescription": "Create professional Video Sales Letters (VSLs) with AI voice cloning. Transform sales pages into compelling video content with your own voice, complete with automated slide generation and video compilation.",
+      "tags": [
+        "VSL Generation",
+        "Voice Cloning",
+        "Slide Design",
+        "Video Compilation",
+        "Script Generation"
+      ],
+      "icon": "🎬",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/vsl-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 104
+    },
+    {
+      "name": "Hero Section Generator",
+      "slug": "hero-section-generator",
+      "categorySlug": "business-builder",
+      "shortDescription": "Generate powerful 3-part headline structures for hero sections using proven psychological frameworks. Create pattern-interrupting headlines with mechanism reveals and outcome + identity shifts.",
+      "longDescription": "Generate powerful 3-part headline structures for hero sections using proven psychological frameworks. Create pattern-interrupting headlines with mechanism reveals and outcome + identity shifts.",
+      "tags": [
+        "3-Part Headlines",
+        "Pattern Interrupts",
+        "Mechanism Reveals",
+        "Identity Shifts",
+        "Psychological Frameworks"
+      ],
+      "icon": "📁",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/herosection-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 105
+    },
+    {
+      "name": "Master Copywriter",
+      "slug": "master-copywriter",
+      "categorySlug": "business-builder",
+      "shortDescription": "Generate high-converting sales copy for digital products, workshops, and software tools. Master persuasion frameworks, emotional drivers, and mechanism-based credibility for maximum conversions.",
+      "longDescription": "Generate high-converting sales copy for digital products, workshops, and software tools. Master persuasion frameworks, emotional drivers, and mechanism-based credibility for maximum conversions.",
+      "tags": [
+        "Sales Copy Generation",
+        "Persuasion Frameworks",
+        "Emotional Drivers",
+        "Objection Handling",
+        "Conversion Optimization"
+      ],
+      "icon": "✍️",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/salescopy-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 106
+    },
+    {
+      "name": "ZipSkills v2.0",
+      "slug": "zipskills-v2-0",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "Create, package, and manage skill bundles with ZipSkills v2.0. Organize multiple skills into cohesive packages for easy distribution and installation with enhanced bundling capabilities and streamlined workflows.",
+      "longDescription": "Create, package, and manage skill bundles with ZipSkills v2.0. Organize multiple skills into cohesive packages for easy distribution and installation with enhanced bundling capabilities and streamlined workflows.",
+      "tags": [
+        "Skill Packaging",
+        "Bundle Management",
+        "Distribution",
+        "Version Control",
+        "Installation Automation"
+      ],
+      "icon": "📦",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/zipskills-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 107
+    },
+    {
+      "name": "Skill Creator v2.0",
+      "slug": "skill-creator-v2-0",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "The most comprehensive skill creation system ever built. 25+ slash commands, 12-phase guided wizard with memory persistence at every step, API integration flow for 3rd party products, skill packaging/testing/validation, 12 production templates (820 lines total), personality configuration, cron/automation setup, guardrails builder, error handling builder, and example prompt generator.",
+      "longDescription": "The most comprehensive skill creation system ever built. 25+ slash commands, 12-phase guided wizard with memory persistence at every step, API integration flow for 3rd party products, skill packaging/testing/validation, 12 production templates (820 lines total), personality configuration, cron/automation setup, guardrails builder, error handling builder, and example prompt generator.",
+      "tags": [
+        "25+ Slash Commands",
+        "12-Phase Wizard",
+        "Memory Persistence",
+        "API Integration",
+        "12 Production Templates",
+        "Personality Config",
+        "Automation Setup",
+        "Guardrails Builder",
+        "Error Handling",
+        "AI Suggestions"
+      ],
+      "icon": "🔧",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/skill-creator-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 108
+    },
+    {
+      "name": "Domain Name Finder",
+      "slug": "domain-name-finder",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "This OpenClaw Skill helps you name your business and find domains. Helps you come up with business names, creates product name ideas, finds available domains automatically, lets you choose the extension you want, generates branding directions, and helps validate your ideas fast.",
+      "longDescription": "This OpenClaw Skill helps you name your business and find domains. Helps you come up with business names, creates product name ideas, finds available domains automatically, lets you choose the extension you want, generates branding directions, and helps validate your ideas fast.",
+      "tags": [
+        "Business Name Generation",
+        "Product Name Ideas",
+        "Domain Availability Check",
+        "Extension Selection",
+        "Branding Directions",
+        "Idea Validation"
+      ],
+      "icon": "🌐",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/domain-name-finder-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 109
+    },
+    {
+      "name": "Cron Scheduler",
+      "slug": "cron-scheduler",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "Advanced scheduling and automation tool for managing recurring tasks. Create, manage, and monitor cron jobs with an intuitive interface. Schedule tasks at precise intervals, set up complex workflows, and automate your business processes effortlessly.",
+      "longDescription": "Advanced scheduling and automation tool for managing recurring tasks. Create, manage, and monitor cron jobs with an intuitive interface. Schedule tasks at precise intervals, set up complex workflows, and automate your business processes effortlessly.",
+      "tags": [
+        "Cron Job Management",
+        "Task Scheduling",
+        "Workflow Automation",
+        "Interval Configuration",
+        "Execution Monitoring"
+      ],
+      "icon": "⏰",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/cron-scheduler-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 110
+    },
+    {
+      "name": "Dream Life Goal",
+      "slug": "dream-life-goal",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "Transform your aspirations into actionable goals. Design your dream life with guided goal-setting frameworks, track progress, and stay motivated. Break down big dreams into achievable milestones and build the life you've always wanted.",
+      "longDescription": "Transform your aspirations into actionable goals. Design your dream life with guided goal-setting frameworks, track progress, and stay motivated. Break down big dreams into achievable milestones and build the life you've always wanted.",
+      "tags": [
+        "Goal Setting",
+        "Progress Tracking",
+        "Milestone Planning",
+        "Motivation Tools",
+        "Life Design Framework"
+      ],
+      "icon": "🎯",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/dream-life-goal-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 111
+    },
+    {
+      "name": "Memory Bank",
+      "slug": "memory-bank",
+      "categorySlug": "chad-s-skills",
+      "shortDescription": "Capture, organize, and retrieve your most important information instantly. Build a personal knowledge base with intelligent tagging, full-text search, and smart recall. Never lose valuable insights or important data again.",
+      "longDescription": "Capture, organize, and retrieve your most important information instantly. Build a personal knowledge base with intelligent tagging, full-text search, and smart recall. Never lose valuable insights or important data again.",
+      "tags": [
+        "Information Capture",
+        "Smart Organization",
+        "Full-Text Search",
+        "Tagging System",
+        "Quick Recall"
+      ],
+      "icon": "🧠",
+      "colorClass": "bg-amber-100",
+      "zipFileUrl": "/uploads/imported/skills/chads-skills/memory-bank-skill.zip",
+      "badges": {
+        "chadRecommended": true,
+        "premium": false,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 112
+    },
+    {
+      "name": "Control Board v2.0.1",
+      "slug": "control-board-v2-0-1",
+      "categorySlug": "control-board",
+      "shortDescription": "Centralized dashboard for managing all your business operations. Monitor metrics, control workflows, manage integrations, and automate processes from a single unified interface.",
+      "longDescription": "Centralized dashboard for managing all your business operations. Monitor metrics, control workflows, manage integrations, and automate processes from a single unified interface.",
+      "tags": [
+        "Unified Dashboard",
+        "Workflow Control",
+        "Integration Management",
+        "Metrics Monitoring",
+        "Process Automation"
+      ],
+      "icon": "📊",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/control-board/control-board-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 113
+    },
+    {
+      "name": "Video Cue v2.0.0",
+      "slug": "video-cue-v2-0-0",
+      "categorySlug": "control-board",
+      "shortDescription": "Professional video content management and cue system. Create, organize, and manage video assets with intelligent cueing, timing markers, and seamless integration for video production workflows.",
+      "longDescription": "Professional video content management and cue system. Create, organize, and manage video assets with intelligent cueing, timing markers, and seamless integration for video production workflows.",
+      "tags": [
+        "Video Management",
+        "Cue System",
+        "Timing Markers",
+        "Asset Organization",
+        "Production Integration"
+      ],
+      "icon": "🎞️",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/control-board/video-cue-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 114
+    },
+    {
+      "name": "Social Post Pipeline v2.3.0",
+      "slug": "social-post-pipeline-v2-3-0",
+      "categorySlug": "control-board",
+      "shortDescription": "Complete social media posting automation pipeline. Schedule, manage, and optimize social posts across multiple platforms with advanced analytics, engagement tracking, and content calendar management.",
+      "longDescription": "Complete social media posting automation pipeline. Schedule, manage, and optimize social posts across multiple platforms with advanced analytics, engagement tracking, and content calendar management.",
+      "tags": [
+        "Multi-Platform Posting",
+        "Scheduling",
+        "Analytics",
+        "Engagement Tracking",
+        "Content Calendar"
+      ],
+      "icon": "📱",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/control-board/social-post-pipeline-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 115
+    },
+    {
+      "name": "Article Cue v2.0.9",
+      "slug": "article-cue-v2-0-9",
+      "categorySlug": "control-board",
+      "shortDescription": "Advanced article creation and management system with AI-powered cue generation. Write, organize, and publish articles with intelligent suggestions, SEO optimization, and multi-channel distribution.",
+      "longDescription": "Advanced article creation and management system with AI-powered cue generation. Write, organize, and publish articles with intelligent suggestions, SEO optimization, and multi-channel distribution.",
+      "tags": [
+        "Article Management",
+        "AI Cue Generation",
+        "SEO Optimization",
+        "Multi-Channel Publishing",
+        "Content Organization"
+      ],
+      "icon": "📄",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/control-board/article-cue-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": false,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 116
+    },
+    {
+      "name": "Create Business v5.0",
+      "slug": "create-business-v5-0",
+      "categorySlug": "business-builder",
+      "shortDescription": "Complete business creation and setup system. Build your business from scratch with guided workflows covering business structure, registration, legal setup, financial configuration, and operational frameworks.",
+      "longDescription": "Complete business creation and setup system. Build your business from scratch with guided workflows covering business structure, registration, legal setup, financial configuration, and operational frameworks.",
+      "tags": [
+        "Business Structure Setup",
+        "Registration Guidance",
+        "Legal Framework",
+        "Financial Configuration",
+        "Operations Planning"
+      ],
+      "icon": "🏢",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/create-business-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": true
+      },
+      "sortOrder": 117
+    },
+    {
+      "name": "Github Vercel Deployment",
+      "slug": "github-vercel-deployment",
+      "categorySlug": "business-builder",
+      "shortDescription": "Streamline your deployment workflow by connecting GitHub repositories to Vercel. Automate deployments, manage environments, and monitor performance with seamless CI/CD integration.",
+      "longDescription": "Streamline your deployment workflow by connecting GitHub repositories to Vercel. Automate deployments, manage environments, and monitor performance with seamless CI/CD integration.",
+      "tags": [
+        "GitHub Integration",
+        "Automated Deployments",
+        "Environment Management",
+        "CI/CD Pipeline",
+        "Performance Monitoring"
+      ],
+      "icon": "🚀",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/github-vercel-deployment-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 118
+    },
+    {
+      "name": "Project Setup",
+      "slug": "project-setup",
+      "categorySlug": "business-builder",
+      "shortDescription": "Complete project initialization and setup system. Configure project structure, dependencies, environments, and deployment settings with guided workflows and best practices.",
+      "longDescription": "Complete project initialization and setup system. Configure project structure, dependencies, environments, and deployment settings with guided workflows and best practices.",
+      "tags": [
+        "Project Initialization",
+        "Dependency Management",
+        "Environment Setup",
+        "Configuration",
+        "Deployment Prep"
+      ],
+      "icon": "💫",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/project-setup-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 119
+    },
+    {
+      "name": "Stripe Setup",
+      "slug": "stripe-setup",
+      "categorySlug": "business-builder",
+      "shortDescription": "Complete Stripe payment integration setup. Configure payment processing, webhooks, subscriptions, and billing with step-by-step guidance and security best practices.",
+      "longDescription": "Complete Stripe payment integration setup. Configure payment processing, webhooks, subscriptions, and billing with step-by-step guidance and security best practices.",
+      "tags": [
+        "Payment Integration",
+        "Webhook Setup",
+        "Subscription Management",
+        "Billing Configuration",
+        "Security"
+      ],
+      "icon": "💳",
+      "colorClass": "bg-purple-100",
+      "zipFileUrl": "/uploads/imported/skills/business-builder/stripe-setup-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 120
+    },
+    {
+      "name": "Skill Package",
+      "slug": "skill-package",
+      "categorySlug": "grand-daddy-skills",
+      "shortDescription": "This Grand Daddy Skill takes ANY OpenClaw skill and automatically creates an ENTIRE funnel around it. Zips the skill, analyzes it, writes copy, creates signup pages, tags in Global Control, creates onboarding workflows, generates follow-up emails, creates delivery pages, and deploys online. Transform skills into automated businesses.",
+      "longDescription": "This Grand Daddy Skill takes ANY OpenClaw skill and automatically creates an ENTIRE funnel around it. Zips the skill, analyzes it, writes copy, creates signup pages, tags in Global Control, creates onboarding workflows, generates follow-up emails, creates delivery pages, and deploys online. Transform skills into automated businesses.",
+      "tags": [
+        "Skill Packaging",
+        "Funnel Creation",
+        "Copy Generation",
+        "Signup Pages",
+        "Workflow Automation",
+        "Email Sequences",
+        "Delivery Pages",
+        "Auto Deployment"
+      ],
+      "icon": "🚀",
+      "colorClass": "bg-red-100",
+      "zipFileUrl": "/uploads/imported/skills/grand-daddy-skills/skill-package-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 121
+    },
+    {
+      "name": "Local Business Prospector",
+      "slug": "local-business-prospector",
+      "categorySlug": "grand-daddy-skills",
+      "shortDescription": "This Grand Daddy Skill finds leads and businesses automatically and follows up for you automatically. Search any area, find any type/number of leads, return all businesses instantly, grade leads by quality, trace domain owner's email, and automatically send emails from GC or your mail system of choice.",
+      "longDescription": "This Grand Daddy Skill finds leads and businesses automatically and follows up for you automatically. Search any area, find any type/number of leads, return all businesses instantly, grade leads by quality, trace domain owner's email, and automatically send emails from GC or your mail system of choice.",
+      "tags": [
+        "Lead Search",
+        "Business Discovery",
+        "Lead Grading",
+        "Email Tracing",
+        "Automated Follow-up",
+        "Multi-area Search"
+      ],
+      "icon": "🎯",
+      "colorClass": "bg-red-100",
+      "zipFileUrl": "/uploads/imported/skills/grand-daddy-skills/local-business-prospector-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 122
+    },
+    {
+      "name": "Affiliate Offer Engine",
+      "slug": "affiliate-offer-engine",
+      "categorySlug": "grand-daddy-skills",
+      "shortDescription": "This Grand Daddy Skill builds entire affiliate promotions for you automatically. Find affiliate offers or analyze existing promotion links. Analyze affiliate/promotion links, create tracking links in Page Sprout, return all JV data (commission, conversions, prizes, EPC), plan freebies and bonuses, create deliverables, deploy pages, create bonus pages, write email broadcasts, build tags for prospects, and create 7-part automated follow-up workflows. A fully automated affiliate campaign builder.",
+      "longDescription": "This Grand Daddy Skill builds entire affiliate promotions for you automatically. Find affiliate offers or analyze existing promotion links. Analyze affiliate/promotion links, create tracking links in Page Sprout, return all JV data (commission, conversions, prizes, EPC), plan freebies and bonuses, create deliverables, deploy pages, create bonus pages, write email broadcasts, build tags for prospects, and create 7-part automated follow-up workflows. A fully automated affiliate campaign builder.",
+      "tags": [
+        "Affiliate Link Analysis",
+        "Tracking Link Creation",
+        "JV Data Extraction",
+        "Freebie Planning",
+        "Bonus Creation",
+        "Page Deployment",
+        "Email Broadcasts",
+        "Prospect Tagging",
+        "7-Part Automation",
+        "Campaign Builder"
+      ],
+      "icon": "💵",
+      "colorClass": "bg-red-100",
+      "zipFileUrl": "/uploads/imported/skills/grand-daddy-skills/affiliate-offer-engine-skill.zip",
+      "badges": {
+        "chadRecommended": false,
+        "premium": true,
+        "official": false,
+        "isNew": false
+      },
+      "sortOrder": 123
+    }
+  ],
+  "titaniumApps": [
+    {
+      "name": "Course Sprout",
+      "slug": "course-sprout",
+      "icon": "🎓",
+      "shortDescription": "Course Sprout is a comprehensive course hosting and membership platform. Manage course access, memberships, users, lessons, gamification, and AI retrieval. Perfect for building community-driven educational experiences.",
+      "longDescription": "Course Sprout is a comprehensive course hosting and membership platform. Manage course access, memberships, users, lessons, gamification, and AI retrieval. Perfect for building community-driven educational experiences.",
+      "featureTags": [
+        "Course Management",
+        "Membership Control",
+        "Lesson Creation",
+        "Gamification",
+        "User Management"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/coursesprout-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#7C3AED",
+      "featureOnHomepage": true,
+      "sortOrder": 1
+    },
+    {
+      "name": "Letterman Newsletter",
+      "slug": "letterman-newsletter",
+      "icon": "📰",
+      "shortDescription": "Letterman is a newsletter/article management platform with AI content generation. Manage publications, articles, and AI-generated content with support for multiple AI models including GPT, Gemini, Grok, and Claude.",
+      "longDescription": "Letterman is a newsletter/article management platform with AI content generation. Manage publications, articles, and AI-generated content with support for multiple AI models including GPT, Gemini, Grok, and Claude.",
+      "featureTags": [
+        "Newsletter Management",
+        "AI Content Generation",
+        "Multi-Model Support",
+        "SEO Optimization",
+        "Article Publishing"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/letterman-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#0D9488",
+      "featureOnHomepage": true,
+      "sortOrder": 2
+    },
+    {
+      "name": "Mintbird",
+      "slug": "mintbird",
+      "icon": "🛍️",
+      "shortDescription": "Create complete sales pages, funnels, and checkout flows with integrated product management. Build multi-step order forms, upsells, downsells, and complete sales workflows.",
+      "longDescription": "Create complete sales pages, funnels, and checkout flows with integrated product management. Build multi-step order forms, upsells, downsells, and complete sales workflows.",
+      "featureTags": [
+        "Sales Page Creation",
+        "Funnel Building",
+        "Product Management",
+        "Order Forms",
+        "Checkout Integration"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/mintbird-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#BE185D",
+      "featureOnHomepage": true,
+      "sortOrder": 3
+    },
+    {
+      "name": "Global Control v1",
+      "slug": "global-control-v1",
+      "icon": "🌐",
+      "shortDescription": "Manage contacts, tags, broadcasts, and workflows with Global Control API. Tag contacts, create reactivation campaigns, manage broadcasts, and automate contact workflows at scale.",
+      "longDescription": "Manage contacts, tags, broadcasts, and workflows with Global Control API. Tag contacts, create reactivation campaigns, manage broadcasts, and automate contact workflows at scale.",
+      "featureTags": [
+        "Contact Management",
+        "Tag Management",
+        "Broadcast Campaigns",
+        "Reactivation Workflows",
+        "API Integration"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/globalcontrol-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#1D4ED8",
+      "featureOnHomepage": true,
+      "sortOrder": 4
+    },
+    {
+      "name": "Page Sprout v1.0",
+      "slug": "page-sprout-v1-0",
+      "icon": "🔗",
+      "shortDescription": "Create PopLinks (shortened tracking links), Lead Pages (lead capture), and Bridge Pages (pre-sell pages) with fast, minimal setup. Manage PopLinks, LeadStep, and Bridge Page workflows via API.",
+      "longDescription": "Create PopLinks (shortened tracking links), Lead Pages (lead capture), and Bridge Pages (pre-sell pages) with fast, minimal setup. Manage PopLinks, LeadStep, and Bridge Page workflows via API.",
+      "featureTags": [
+        "PopLink Creation",
+        "Lead Capture Pages",
+        "Bridge Pages",
+        "Link Tracking",
+        "URL Shortening"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/page-sprout-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#0891B2",
+      "featureOnHomepage": true,
+      "sortOrder": 5
+    },
+    {
+      "name": "QuizForma",
+      "slug": "quizforma",
+      "icon": "📋",
+      "shortDescription": "Create interactive quizzes and forms to engage your audience, capture leads, and gather valuable data. Build custom quiz logic, scoring systems, and lead capture workflows.",
+      "longDescription": "Create interactive quizzes and forms to engage your audience, capture leads, and gather valuable data. Build custom quiz logic, scoring systems, and lead capture workflows.",
+      "featureTags": [
+        "Quiz Builder",
+        "Form Creation",
+        "Lead Capture",
+        "Scoring Logic",
+        "Data Analytics"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/quizforma-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#9333EA",
+      "featureOnHomepage": true,
+      "sortOrder": 6
+    },
+    {
+      "name": "PostStream Social",
+      "slug": "poststream-social",
+      "icon": "📱",
+      "shortDescription": "Schedule, publish, and manage social media posts across multiple platforms. Automate your social media strategy with PostStream's scheduling and analytics tools.",
+      "longDescription": "Schedule, publish, and manage social media posts across multiple platforms. Automate your social media strategy with PostStream's scheduling and analytics tools.",
+      "featureTags": [
+        "Multi-Platform Publishing",
+        "Post Scheduling",
+        "Social Analytics",
+        "Content Calendar",
+        "Engagement Tracking"
+      ],
+      "applicationUrl": "/uploads/imported/skills/titanium-suite/poststream-skill.zip",
+      "buttonLabel": "Download Skill",
+      "accentColor": "#DB2777",
+      "featureOnHomepage": true,
+      "sortOrder": 7
+    }
+  ],
+  "homepage": {
+    "chadsSkillSlugs": [
+      "inbox-copywriter",
+      "zipskills-v2-0",
+      "skill-creator-v2-0",
+      "domain-name-finder",
+      "cron-scheduler",
+      "dream-life-goal",
+      "memory-bank"
+    ],
+    "featuredThisWeekSlugs": [
+      "activecampaign-email",
+      "airtable-db",
+      "anthropic-assistant",
+      "asana-productivity",
+      "asana-tasks"
+    ],
+    "titaniumAppSlugs": [
+      "course-sprout",
+      "letterman-newsletter",
+      "mintbird",
+      "global-control-v1",
+      "page-sprout-v1-0",
+      "quizforma",
+      "poststream-social"
+    ],
+    "chadsPicks": [
+      {
+        "type": "skill",
+        "slug": "inbox-copywriter"
+      },
+      {
+        "type": "app",
+        "slug": "global-control-v1"
+      },
+      {
+        "type": "app",
+        "slug": "letterman-newsletter"
+      }
+    ]
+  }
+}

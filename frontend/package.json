@@ -1,0 +1,50 @@
+{
+  "name": "titanium-marketplace-frontend",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "nuxt": "^3.13.2",
+    "vue": "3.5.28",
+    "vue-router": "^4.4.5"
+  },
+  "devDependencies": {
+    "@nuxtjs/tailwindcss": "^6.12.1",
+    "@pinia/nuxt": "^0.5.5",
+    "pinia": "^2.2.4"
+  },
+  "comment": "Vue pinned to 3.5.28: vue@3.5.36 and 3.5.40 are mis-published on npm with broken 'workspace:*' dependency specs. Overrides force the whole @vue/* family to a clean version so the resolver never reads the bad manifests.",
+  "pnpm": {
+    "overrides": {
+      "vue": "3.5.28",
+      "@vue/shared": "3.5.28",
+      "@vue/compiler-core": "3.5.28",
+      "@vue/compiler-dom": "3.5.28",
+      "@vue/compiler-sfc": "3.5.28",
+      "@vue/compiler-ssr": "3.5.28",
+      "@vue/runtime-core": "3.5.28",
+      "@vue/runtime-dom": "3.5.28",
+      "@vue/reactivity": "3.5.28",
+      "@vue/server-renderer": "3.5.28"
+    }
+  },
+  "overrides": {
+    "vue": "3.5.28",
+    "@vue/shared": "3.5.28",
+    "@vue/compiler-core": "3.5.28",
+    "@vue/compiler-dom": "3.5.28",
+    "@vue/compiler-sfc": "3.5.28",
+    "@vue/compiler-ssr": "3.5.28",
+    "@vue/runtime-core": "3.5.28",
+    "@vue/runtime-dom": "3.5.28",
+    "@vue/reactivity": "3.5.28",
+    "@vue/server-renderer": "3.5.28"
+  }
+}

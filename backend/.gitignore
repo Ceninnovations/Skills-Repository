@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+*.log
+
+# Ignore runtime uploads, but keep the imported skill ZIPs the app ships with
+uploads/*
+!uploads/imported
+
+.DS_Store
